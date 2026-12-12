@@ -19,7 +19,7 @@ function VendorManagement() {
   const token = localStorage.getItem("token");
 
   const api = axios.create({
-    baseURL: "http://localhost:8080/api",
+    baseURL: "https://shardai-drycleaners.onrender.com/api",
     headers: { Authorization: `Bearer ${token}` },
   });
 

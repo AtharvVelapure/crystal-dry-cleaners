@@ -35,7 +35,7 @@ function ShopDashboard() {
       setError("");
 
       const response = await axios.get(
-        "http://localhost:8080/api/orders",
+        "https://shardai-drycleaners.onrender.com/api/orders",
         {
           headers: {
             Authorization: `Bearer ${token}`,

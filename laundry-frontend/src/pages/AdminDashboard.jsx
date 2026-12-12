@@ -3,9 +3,9 @@ import { useNavigate } from "react-router-dom";
 import axios from "axios";
 import "./AdminDashboard.css";
 
-const API_URL = "http://localhost:8080/api/admin/dashboard";
-const SHOPS_API_URL = "http://localhost:8080/api/admin/shops";
-const CREATE_SHOP_API_URL = "http://localhost:8080/api/admin/shops";
+const API_URL = "https://shardai-drycleaners.onrender.com/api/admin/dashboard";
+const SHOPS_API_URL = "https://shardai-drycleaners.onrender.com/api/admin/shops";
+const CREATE_SHOP_API_URL = "https://shardai-drycleaners.onrender.com/api/admin/shops";
 
 function formatCurrency(amount) {
   return new Intl.NumberFormat("en-IN", {

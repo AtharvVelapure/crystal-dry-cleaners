@@ -17,7 +17,7 @@ import {
 
 import "./Login.css";
 
-const API_URL = "http://localhost:8080/api/auth";
+const API_URL = "https://shardai-drycleaners.onrender.com/api/auth";
 
 function Login() {
   const navigate = useNavigate();

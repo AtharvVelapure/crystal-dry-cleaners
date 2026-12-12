@@ -17,7 +17,7 @@ import {
 import ShopLayout from "./ShopLayout";
 import "./RevenueManagement.css";
 
-const API_URL = "http://localhost:8080/api";
+const API_URL = "https://shardai-drycleaners.onrender.com/api";
 
 function RevenueManagement() {
   const navigate = useNavigate();
