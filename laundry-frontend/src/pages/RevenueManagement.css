@@ -1,0 +1,368 @@
+
+.revenue-main {
+  width: 100%;
+  padding: 32px;
+  color: #26363c;
+  font-family: "DM Sans", sans-serif;
+}
+
+.revenue-header,
+.revenue-section-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.revenue-breadcrumb {
+  color: #c5a46d;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  margin: 0 0 10px;
+}
+
+.revenue-header h1 {
+  color: #142b36;
+  font-family: "Playfair Display", serif;
+  font-size: 30px;
+  margin: 0;
+}
+
+.revenue-subtitle,
+.revenue-section-heading p,
+.revenue-transactions-section > div:first-child p {
+  color: #758087;
+  font-size: 14px;
+  margin: 8px 0 0;
+}
+
+.revenue-refresh {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border: 1px solid #e2ded5;
+  background: #fff;
+  color: #142b36;
+  padding: 11px 17px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.revenue-refresh:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.revenue-filters {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 18px;
+  margin: 28px 0;
+  padding: 18px;
+  background: #fff;
+  border: 1px solid #e2ded5;
+  border-radius: 12px;
+}
+
+.revenue-period-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.revenue-period-buttons button {
+  border: 1px solid #e2ded5;
+  background: #fff;
+  color: #758087;
+  padding: 9px 15px;
+  border-radius: 7px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.revenue-period-buttons button.active {
+  background: #142b36;
+  border-color: #142b36;
+  color: #fff;
+}
+
+.revenue-date-inputs {
+  display: flex;
+  gap: 12px;
+}
+
+.revenue-date-inputs label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  color: #758087;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.revenue-date-inputs input {
+  border: 1px solid #e2ded5;
+  border-radius: 7px;
+  padding: 9px;
+  color: #26363c;
+  background: #fff;
+  font-family: inherit;
+}
+
+.revenue-alert {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 16px;
+  margin-bottom: 20px;
+  background: #fff0ee;
+  border: 1px solid #f0c9c3;
+  border-radius: 8px;
+  color: #a33b30;
+  font-size: 14px;
+}
+
+.revenue-loading,
+.revenue-empty {
+  padding: 40px 20px;
+  text-align: center;
+  color: #758087;
+  background: #fff;
+  border: 1px solid #e2ded5;
+  border-radius: 12px;
+}
+
+.revenue-summary-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+  margin-bottom: 28px;
+}
+
+.revenue-card {
+  padding: 22px;
+  background: #fff;
+  border: 1px solid #e2ded5;
+  border-radius: 12px;
+  min-width: 0;
+}
+
+.revenue-card.total {
+  background: #142b36;
+  color: #fff;
+  border-color: #142b36;
+}
+
+.revenue-card-icon,
+.revenue-method-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 10px;
+  background: #f5f0e7;
+  color: #a7834d;
+  margin-bottom: 18px;
+}
+
+.revenue-card span {
+  display: block;
+  color: #758087;
+  font-size: 13px;
+}
+
+.revenue-card.total span {
+  color: #d9dfe1;
+}
+
+.revenue-card h2 {
+  margin: 8px 0;
+  color: #142b36;
+  font-size: 23px;
+  overflow-wrap: anywhere;
+}
+
+.revenue-card.total h2 {
+  color: #fff;
+}
+
+.revenue-card small {
+  color: #758087;
+  font-size: 12px;
+}
+
+.revenue-card.total small {
+  color: #d9dfe1;
+}
+
+.revenue-method-section,
+.revenue-transactions-section {
+  padding: 24px;
+  margin-bottom: 25px;
+  background: #fff;
+  border: 1px solid #e2ded5;
+  border-radius: 12px;
+}
+
+.revenue-method-section h2,
+.revenue-transactions-section h2 {
+  color: #142b36;
+  font-size: 19px;
+  margin: 0;
+}
+
+.revenue-method-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 22px;
+}
+
+.revenue-method-card {
+  padding: 18px;
+  border: 1px solid #eee9df;
+  border-radius: 10px;
+}
+
+.revenue-method-top {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #758087;
+  font-size: 13px;
+}
+
+.revenue-method-icon {
+  width: 36px;
+  height: 36px;
+  margin: 0;
+}
+
+.revenue-method-icon.cash {
+  color: #56856c;
+  background: #edf5ef;
+}
+
+.revenue-method-icon.upi {
+  color: #6179a6;
+  background: #eef1f8;
+}
+
+.revenue-method-icon.card {
+  color: #a7834d;
+  background: #f5f0e7;
+}
+
+.revenue-method-card h3 {
+  margin: 17px 0;
+  color: #142b36;
+  font-size: 21px;
+}
+
+.revenue-progress {
+  width: 100%;
+  height: 7px;
+  overflow: hidden;
+  background: #f0eee9;
+  border-radius: 20px;
+}
+
+.revenue-progress-fill {
+  height: 100%;
+  border-radius: 20px;
+  background: #c5a46d;
+}
+
+.revenue-progress-fill.cash {
+  background: #6e9c7e;
+}
+
+.revenue-progress-fill.upi {
+  background: #718bb7;
+}
+
+.revenue-progress-fill.card {
+  background: #c5a46d;
+}
+
+.revenue-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+  margin-top: 20px;
+}
+
+.revenue-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.revenue-table th {
+  padding: 14px;
+  color: #758087;
+  background: #faf9f6;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.revenue-table td {
+  padding: 16px 14px;
+  border-bottom: 1px solid #eee9df;
+  color: #26363c;
+  font-size: 14px;
+}
+
+.revenue-table-amount {
+  color: #142b36 !important;
+  font-weight: 700;
+}
+
+@media (max-width: 1100px) {
+  .revenue-summary-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 700px) {
+  .revenue-main {
+    padding: 20px 14px;
+  }
+
+  .revenue-header {
+    align-items: flex-start;
+  }
+
+  .revenue-header h1 {
+    font-size: 25px;
+  }
+
+  .revenue-filters {
+    align-items: stretch;
+  }
+
+  .revenue-date-inputs {
+    flex-wrap: wrap;
+  }
+
+  .revenue-date-inputs label {
+    flex: 1;
+    min-width: 130px;
+  }
+
+  .revenue-summary-grid,
+  .revenue-method-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .revenue-method-section,
+  .revenue-transactions-section {
+    padding: 17px;
+  }
+}

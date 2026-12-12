@@ -1,0 +1,8 @@
+
+/* Application-wide styles are maintained in index.css.
+   Page-specific styles belong in their respective CSS files. */
+
+.app {
+  width: 100%;
+  min-height: 100vh;
+}
